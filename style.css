@@ -1,0 +1,363 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, rgba(56, 206, 255, 0.25), transparent 55%),
+    radial-gradient(circle at 20% 60%, rgba(181, 255, 145, 0.18), transparent 55%),
+    radial-gradient(circle at 80% 60%, rgba(244, 129, 255, 0.18), transparent 55%),
+    #0a0f1f;
+  color: #f2f4fb;
+  background-size: 300% 300%;
+  animation: glowBackground 12s ease-in-out infinite;
+}
+
+@keyframes glowBackground {
+  0% {
+    background-position: 0% 40%;
+  }
+  50% {
+    background-position: 100% 60%;
+  }
+  100% {
+    background-position: 0% 40%;
+  }
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  /* padding: 0 24px; */
+  overflow: hidden;
+}
+
+header{
+    /* border-bottom: 2px solid chartreuse; */
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: azure; */
+    /* color: azure; */
+    padding: 5px 0;
+}
+
+.logo a{
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+}
+
+.logo h2{
+    padding-left: 10px;
+    background: linear-gradient(to right, chartreuse, green);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.logo img{
+    width: 50px;
+    height: 50px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    padding: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f2f4fb;
+    /* font-size: 13px; */
+    font-weight: bold;
+}
+
+button{
+    padding: 10px;
+    height: 30px;
+    border-radius: 5px;
+    border-style: none;
+}
+
+.btn{
+    background: chartreuse;
+    color: black;
+    font-weight: bold;
+}
+
+.btn.connected {
+    background: rgba(0, 0, 0, 0.35);
+    color: #adff2f;
+    border: 1px solid rgba(173, 255, 47, 0.8);
+}
+
+.wallet-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.wallet-info {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#hero{
+    padding-top: 50px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+}
+
+#keep{
+    margin-bottom: 0;
+}
+
+.hero h1{
+    margin-top: 0;
+    font-size: 50px;
+    color: #f2f4fb;
+}
+
+#invest {
+    color: chartreuse;
+}
+
+.H1{
+    background: linear-gradient(to right, chartreuse, green);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#crypto{
+    padding: 40px 0;
+}
+
+#crypto .crypto {
+  overflow: hidden;
+  position: relative;
+  padding: 1rem 0;
+}
+
+#crypto .crypto-track {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  animation: scrollCrypto 24s linear infinite;
+}
+
+#crypto .crypto-card {
+  min-width: 200px;
+  padding: 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+#crypto .crypto-card i {
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+  color: rgba(165, 255, 185, 0.9);
+}
+
+#crypto .crypto-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#crypto .crypto-card .symbol {
+  margin: 0.25rem 0 0.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 700;
+}
+
+#crypto .crypto-card .price {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+@keyframes scrollCrypto {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 840px) {
+  #crypto .crypto-track {
+    gap: 0.75rem;
+  }
+}
+
+
+#btc .btc {
+    display: grid;
+    gap: 5rem;
+    grid-template-columns: 1fr minmax(320px, 380px);
+    padding: 5rem 0;
+}
+
+#btc .btc1 button {
+    margin-top: 70px;
+}
+
+#btc .convert {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 1.8rem;
+    /* display: flex;
+    flex-direction: column; */
+    gap: 0.75rem;
+}
+
+#btc .convert input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 1rem;
+}
+
+#btc .convert button {
+  width: 100%;
+  padding: 10px ;
+  border: none;
+  border-radius: 12px;
+  background: green;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+#btc .convert button:hover {
+  background: #2e6ef2;
+  transform: translateY(-1px);
+}
+
+#btc .convert .status {
+    padding-top: 10px;
+  font-size: 14.4px;
+  margin: 0;
+  min-height: 1.2rem;
+}
+
+.convert h3{
+    padding-top: 20px;
+    text-align: center;
+}
+
+#btc .convert .pay{
+    display: flex;
+    justify-content: space-between;
+    /* font-size: 20px; */
+}
+
+.pay i{
+    font-size: 35px;
+    padding-left: 10px;
+    
+}
+
+#earn{
+    padding: 40px 0;
+}
+
+.earn {
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+.earn img {
+    /* width: 600px; */
+    height: 500px;
+    border-radius: 10px;
+    border: 1px solid chartreuse;
+}
+
+.earn button{
+    margin-top: 40px;
+}
+
+#trust {
+    padding: 30px 0;
+}
+
+.trust {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+}
+
+.trust-card p{
+    margin-top: 0;
+}
+
+.trust-card h3{
+    margin-bottom: 10px;
+}
+
+.trust-card i{
+    border: 1px solid chartreuse;
+    padding: 10px;
+    border-radius: 50%;
+    color: chartreuse;
+}
+
+.trust2{
+    margin-top: 40px;
+}
+
+.trust2 button{
+    margin-top: 30px;
+}
+
+#install{
+    padding: 40px 0;
+}
+
+.install {
+    border: 1px solid chartreuse;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10rem;
+    min-height: 300px;
+
+}
+
+@media (max-width: 840px) {
+  #btc .btc {
+    grid-template-columns: 1fr;
+  }
+}
